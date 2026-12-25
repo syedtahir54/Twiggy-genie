@@ -47,3 +47,20 @@ Any Python host. Start command: `python3 app.py` with `PORT` env set (Render/Rai
 
 ## Architecture
 See `ARCHITECTURE.md`.
+
+## Feature status
+- M1 Auth/profile: done (token per user, diet/allergens/city/budget)
+- M2 Commerce API: done (filters, ETA, lifecycle, closed rules)
+- M3 MCP server: done (8 tools, per-user Bearer, confirmation flow)
+- M4 Genie agent: done (multi-turn edits, clarifying/preview, yes before order)
+- M5 Guardrails: done (allergen, diet, budget warn, injection stripping)
+- M6 Evals: done (30 intents, see eval_results.json)
+- G1 Streaming/tool trace: tool trace visible in UI; token streaming not implemented
+- G2 Preference memory: not implemented
+- G3 Live tracking push: status polling via track_order; SSE not implemented
+
+## AI usage log
+AI tools were used for code generation and debugging. I reviewed the code, ran tests/evals, deployed it, and can explain the guardrails, confirmation flow and architecture in the walkthrough.
+
+## Env example
+PORT=8000
