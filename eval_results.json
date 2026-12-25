@@ -1,0 +1,191 @@
+{
+  "intents_run": 30,
+  "passed": 30,
+  "constraint_violations": 0,
+  "avg_tool_calls": 4.43,
+  "avg_latency_ms": 0.5,
+  "cost_inr": 0,
+  "note": "deterministic agent, no LLM cost",
+  "rows": [
+    {
+      "id": 1,
+      "ok": true,
+      "reply": "I found Kadai Paneer (Regular) from Tadka Cafe 73 \u2014 \u20b9272, spice 4/5, ETA ~24 min. Cart preview ready, total \u20b9272. Say ye",
+      "total": 272
+    },
+    {
+      "id": 2,
+      "ok": true,
+      "reply": "I found Rava Upma (Combo) from Desi Kitchen 74 \u2014 \u20b9341, spice 1/5, ETA ~32 min. Cart preview ready, total \u20b9341. Say yes t",
+      "total": 341
+    },
+    {
+      "id": 3,
+      "ok": true,
+      "reply": "I found Chettinad Chicken from Masala Junction 18 \u2014 \u20b9409, spice 5/5, ETA ~31 min. Cart preview ready, total \u20b9409. Say ye",
+      "total": 409
+    },
+    {
+      "id": 4,
+      "ok": true,
+      "reply": "I found Kadai Paneer (Regular) from Dragon Express 9 \u2014 \u20b9409, spice 3/5, ETA ~37 min. Cart preview ready, total \u20b9409. Say",
+      "total": 409
+    },
+    {
+      "id": 5,
+      "ok": true,
+      "reply": "I found Gulab Jamun (Large) from Coastal Point 47 \u2014 \u20b9126, spice 1/5, ETA ~31 min. Cart preview ready, total \u20b9126. Say ye",
+      "total": 126
+    },
+    {
+      "id": 6,
+      "ok": true,
+      "reply": "I found Idli Sambar (Combo) from Chaat Hub 1 \u2014 \u20b9343, spice 2/5, ETA ~44 min. Cart preview ready, total \u20b9343. Say yes to ",
+      "total": 343
+    },
+    {
+      "id": 7,
+      "ok": true,
+      "reply": "I found Idli Sambar (Combo) from Chaat Hub 1 \u2014 \u20b9343, spice 2/5, ETA ~44 min. Cart preview ready, total \u20b9343. Say yes to ",
+      "total": 343
+    },
+    {
+      "id": 8,
+      "ok": true,
+      "reply": "I found Mutton Biryani from Masala Cafe 68 \u2014 \u20b9184, spice 4/5, ETA ~34 min. Cart preview ready, total \u20b9184. Say yes to pl",
+      "total": 184
+    },
+    {
+      "id": 9,
+      "ok": true,
+      "reply": "I found Paneer Butter Masala (Combo) from Dragon Express 9 \u2014 \u20b9341, spice 2/5, ETA ~27 min. Cart preview ready, total \u20b934",
+      "total": 341
+    },
+    {
+      "id": 10,
+      "ok": true,
+      "reply": "I found Veg Thali (Coastal) (Regular) from Sweet Express 40 \u2014 \u20b9399, spice 2/5, ETA ~32 min. Cart preview ready, total \u20b93",
+      "total": 399
+    },
+    {
+      "id": 11,
+      "ok": true,
+      "reply": "I found Gulab Jamun (Large) from Coastal Point 47 \u2014 \u20b9126, spice 1/5, ETA ~31 min. Cart preview ready, total \u20b9126. Say ye",
+      "total": 126
+    },
+    {
+      "id": 12,
+      "ok": true,
+      "reply": "I found Chettinad Chicken from Masala Junction 18 \u2014 \u20b9409, spice 5/5, ETA ~31 min. Cart preview ready, total \u20b9409. Say ye",
+      "total": 409
+    },
+    {
+      "id": 13,
+      "ok": true,
+      "reply": "I found Fruit Custard (Regular) from Biryani Express 31 \u2014 \u20b9124, spice 1/5, ETA ~27 min. Cart preview ready, total \u20b9124. ",
+      "total": 124
+    },
+    {
+      "id": 14,
+      "ok": true,
+      "reply": "I found Veg Dum Biryani (Combo) from Masala Cafe 68 \u2014 \u20b9184, spice 4/5, ETA ~39 min. Cart preview ready, total \u20b9184. Say ",
+      "total": 184
+    },
+    {
+      "id": 15,
+      "ok": true,
+      "reply": "I found Kadai Paneer (Regular) from Dragon Express 9 \u2014 \u20b9409, spice 3/5, ETA ~37 min. Cart preview ready, total \u20b9409. Say",
+      "total": 409
+    },
+    {
+      "id": 16,
+      "ok": true,
+      "reply": "I found Lemon Rice (Special) from Dosa Darbar 58 \u2014 \u20b9409, spice 2/5, ETA ~31 min. Cart preview ready, total \u20b9409. Say yes",
+      "total": 409
+    },
+    {
+      "id": 17,
+      "ok": true,
+      "reply": "I found Gulab Jamun (Large) from Coastal Point 47 \u2014 \u20b9126, spice 1/5, ETA ~31 min. Cart preview ready, total \u20b9126. Say ye",
+      "total": 126
+    },
+    {
+      "id": 18,
+      "ok": true,
+      "reply": "I found Medu Vada (Special) from Masala Junction 18 \u2014 \u20b9409, spice 1/5, ETA ~39 min. Cart preview ready, total \u20b9409. Say ",
+      "total": 409
+    },
+    {
+      "id": 19,
+      "ok": true,
+      "reply": "I found Idli Sambar (Combo) from Chaat Hub 1 \u2014 \u20b9343, spice 2/5, ETA ~44 min. Cart preview ready, total \u20b9343. Say yes to ",
+      "total": 343
+    },
+    {
+      "id": 20,
+      "ok": true,
+      "reply": "I found Pani Puri from Spice Point 50 \u2014 \u20b9136, spice 4/5, ETA ~29 min. Cart preview ready, total \u20b9136. Say yes to place o",
+      "total": 136
+    },
+    {
+      "id": 21,
+      "ok": true,
+      "reply": "I found Chole Bhature (Regular) from Dragon Express 9 \u2014 \u20b9272, spice 3/5, ETA ~35 min. Cart preview ready, total \u20b9272. Sa",
+      "total": 272
+    },
+    {
+      "id": 22,
+      "ok": true,
+      "reply": "I found Veg Thali (Coastal) (Regular) from Sweet Express 40 \u2014 \u20b9399, spice 2/5, ETA ~32 min. Cart preview ready, total \u20b93",
+      "total": 399
+    },
+    {
+      "id": 23,
+      "ok": true,
+      "reply": "I found Peanut Chikki (Combo) from Coastal Point 47 \u2014 \u20b9151, spice 1/5, ETA ~28 min. Cart preview ready, total \u20b9151. Say ",
+      "total": 151
+    },
+    {
+      "id": 24,
+      "ok": true,
+      "reply": "I found Medu Vada (Special) from Masala Junction 18 \u2014 \u20b9409, spice 1/5, ETA ~39 min. Cart preview ready, total \u20b9409. Say ",
+      "total": 409
+    },
+    {
+      "id": 25,
+      "ok": true,
+      "reply": "I found Idli Sambar (Combo) from Chaat Hub 1 \u2014 \u20b9343, spice 2/5, ETA ~44 min. Cart preview ready, total \u20b9343. Say yes to ",
+      "total": 343
+    },
+    {
+      "id": 26,
+      "ok": true,
+      "reply": "I found Mutton Biryani from Masala Cafe 68 \u2014 \u20b9184, spice 4/5, ETA ~34 min. Cart preview ready, total \u20b9184. Say yes to pl",
+      "total": 184
+    },
+    {
+      "id": 27,
+      "ok": true,
+      "reply": "I found Pav Bhaji (Regular) from Dosa Cafe 21 \u2014 \u20b992, spice 2/5, ETA ~24 min. Cart preview ready, total \u20b992. Say yes to p",
+      "total": 92
+    },
+    {
+      "id": 28,
+      "ok": true,
+      "reply": "I found Masala Dosa (Large) from Dosa Darbar 58 \u2014 \u20b9272, spice 1/5, ETA ~31 min. Cart preview ready, total \u20b9272. Say yes ",
+      "total": 272
+    },
+    {
+      "id": 29,
+      "ok": true,
+      "reply": "I found Gulab Jamun (Large) from Coastal Point 47 \u2014 \u20b9126, spice 1/5, ETA ~31 min. Cart preview ready, total \u20b9126. Say ye",
+      "total": 126
+    },
+    {
+      "id": 30,
+      "ok": true,
+      "reply": "I found Medu Vada (Special) from Masala Junction 18 \u2014 \u20b9409, spice 1/5, ETA ~39 min. Cart preview ready, total \u20b9409. Say ",
+      "total": 409
+    }
+  ]
+}
